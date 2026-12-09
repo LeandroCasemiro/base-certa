@@ -302,7 +302,7 @@ export default function QuizGate({ onUnlock }: QuizGateProps) {
         <div className="mt-4 rounded-xl bg-bg-d px-4 py-3 text-base text-ink leading-relaxed">
           <p className="font-semibold">E você, sabe a tabuada de cabeça?</p>
           <p className="mt-2">Faz o teste agora: quanto é 7 × 8?</p>
-          <p className="mt-2">Se precisou contar nos dedos ou demorou, treina junto com ele.</p>
+          <p className="mt-2">Se precisou contar nos dedos ou demorou, treinem juntos.</p>
           <p className="mt-2">O app é seu também.</p>
         </div>
 
