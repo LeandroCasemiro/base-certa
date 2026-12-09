@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { DifficultyLevel, GameMode, TabuadaConfig } from '@/lib/types'
-import { isUnlocked, tabuadaVariantKey } from '@/lib/storage'
+import { isUnlocked, setUnlocked, tabuadaVariantKey } from '@/lib/storage'
 import { useGameSession } from '@/hooks/useGameSession'
 import { getRoundLabel } from '@/lib/labels'
 import HomeScreen from '@/components/HomeScreen'
@@ -31,8 +31,25 @@ export default function Page() {
   const [travado, setTravado] = useState<{ item: ItemTravado; quis: string } | null>(null)
 
   useEffect(() => {
+    // 09/12/2026: ?app=1 entra no endereço depois do quiz; no iPhone o atalho da tela
+    // inicial não enxerga o que o Safari guardou, mas salva o endereço com essa marca.
+    if (new URLSearchParams(window.location.search).get('app') === '1') {
+      setUnlocked()
+      setUnlockedState(true)
+      return
+    }
     setUnlockedState(isUnlocked())
   }, [])
+
+  // Depois de liberado, deixa a marca ?app=1 no endereço (para o atalho da tela inicial)
+  useEffect(() => {
+    if (!unlocked) return
+    const url = new URL(window.location.href)
+    if (url.searchParams.get('app') !== '1') {
+      url.searchParams.set('app', '1')
+      window.history.replaceState(null, '', url.toString())
+    }
+  }, [unlocked])
 
   const {
     mode,
