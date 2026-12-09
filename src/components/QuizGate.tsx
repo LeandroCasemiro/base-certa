@@ -81,7 +81,7 @@ export default function QuizGate({ onUnlock }: QuizGateProps) {
             dentro de um combinado de tempo útil na tela; depois abriu para outras famílias. */}
         <div className="mt-6 flex flex-col gap-4 text-base min-[380px]:text-lg leading-relaxed text-ink">
           <p>Oi, eu sou o Leandro Casemiro.</p>
-          <p>Sou professor de matemática da rede estadual do Rio desde 2008. E sou pai.</p>
+          <p>Sou professor de matemática da rede estadual do Rio desde 2008. E sou pai da Yasmin.</p>
           <p>
             Fiz este app para a minha filha aprender a tabuada. Ela adora ficar no celular, então fiz um combinado com
             ela de ter um tempo útil na tela.
@@ -326,14 +326,18 @@ export default function QuizGate({ onUnlock }: QuizGateProps) {
 
         <div className="mt-10 border-t-2 border-line pt-6">
           <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted">Quem fez este app</p>
-          <p className="mt-3 text-base leading-relaxed text-ink">Além de professor, eu criei o Pai MOVIDO.</p>
-          {/* 18/11/2026: mesmas palavras da bio final de 15/11 (AJUSTE POSICIONAMENTO\08-POSICIONAMENTO-15-11.txt).
-              Antes: "não quer viver no automático" + Diagnóstico MOVIDO. Aprovado pelo Leandro em 18/11. */}
-          <p className="mt-3 text-base leading-relaxed text-ink">Pai que aprende é pai que ensina.</p>
+          {/* 08/12/2026: texto novo aprovado pelo Leandro (bio nova de 08/12). Antes (18/11): "Além de professor, eu criei
+              o Pai MOVIDO. / Pai que aprende é pai que ensina. / Eu ajudo pais a mudar o pensamento por trás das piores
+              decisões, antes que chegue no filho. / Comece pelo livro: Protocolo CRE." */}
+          <p className="mt-3 text-base leading-relaxed text-ink">Sou o Leandro, professor de matemática.</p>
           <p className="mt-3 text-base leading-relaxed text-ink">
-            Eu ajudo pais a mudar o pensamento por trás das piores decisões, antes que chegue no filho.
+            Criei este app para treinar a tabuada com a minha filha em casa.
           </p>
-          <p className="mt-3 text-base leading-relaxed text-ink">Comece pelo livro: Protocolo CRE.</p>
+          <p className="mt-3 text-base leading-relaxed text-ink">
+            Hoje eu ajudo pais a participarem do aprendizado dos filhos, treinando a matemática básica do dia a dia e o
+            uso da IA de forma mais inteligente.
+          </p>
+          <p className="mt-3 text-base leading-relaxed text-ink">Se quiser ir além da tabuada, comece pelo livro.</p>
           <div className="mt-4 flex flex-col gap-2">
             <a
               href={LIVRO_URL}
